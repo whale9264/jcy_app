@@ -1,0 +1,8 @@
+# 源码运行环境：Windows 10/11、Python 3.9（64 位）、已安装 Tk。
+# 直接运行打包后的 exe 不需要安装这些依赖。
+Pillow==11.3.0
+easyocr==1.7.2
+numpy==2.0.2
+# EasyOCR 会安装 PyTorch、OpenCV、SciPy、scikit-image 等运行依赖。
+# 本次实测环境：torch 2.8.0+cpu / torchvision 0.23.0+cpu / opencv 4.13.0.92。
+# 仅重新打包 exe 时还需要：pyinstaller==6.19.0
